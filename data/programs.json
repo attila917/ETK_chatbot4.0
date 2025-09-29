@@ -1,0 +1,80 @@
+{
+  "generated_at": "2025-09-29T16:25:40.219587Z",
+  "programs": [
+    {
+      "id": "apolas_bsc_apolo",
+      "level": "BSc",
+      "domain": "Ápolás és betegellátás",
+      "program": "Ápolás és betegellátás alapszak",
+      "track": "Ápoló",
+      "duration_semesters": 8,
+      "modes": [
+        "nappali",
+        "levelező"
+      ],
+      "financing": [
+        "állami",
+        "önköltség"
+      ],
+      "goals": "Elhivatott, gyakorlatorientált ápolók képzése.",
+      "practice": "Szaktantermek + intézményi gyakorlat.",
+      "careers": "Kórházak, házi ápolás, idősellátás."
+    },
+    {
+      "id": "apolas_bsc_gyogytornasz",
+      "level": "BSc",
+      "domain": "Ápolás és betegellátás",
+      "program": "Ápolás és betegellátás alapszak",
+      "track": "Gyógytornász-fizioterapeuta",
+      "duration_semesters": 8,
+      "modes": [
+        "nappali"
+      ],
+      "goals": "Mozgásterápiás kompetenciák fejlesztése.",
+      "practice": "Kórházi gyakorlatok az első évtől.",
+      "careers": "Kórházak, sport, wellness."
+    },
+    {
+      "id": "apolas_bsc_mentotiszt",
+      "level": "BSc",
+      "domain": "Ápolás és betegellátás",
+      "program": "Ápolás és betegellátás alapszak",
+      "track": "Mentőtiszt",
+      "duration_semesters": 8,
+      "modes": [
+        "nappali",
+        "levelező"
+      ],
+      "goals": "Sürgősségi ellátás, életmentés.",
+      "practice": "OMSZ/klinikum gyakorlatok.",
+      "careers": "OMSZ, sürgősségi osztályok, honvédség."
+    },
+    {
+      "id": "apolas_bsc_szuleszno",
+      "level": "BSc",
+      "domain": "Ápolás és betegellátás",
+      "program": "Ápolás és betegellátás alapszak",
+      "track": "Szülésznő",
+      "duration_semesters": 8,
+      "modes": [
+        "nappali",
+        "levelező"
+      ],
+      "goals": "Szülészeti-nőgyógyászati ellátás.",
+      "careers": "Szülészeti osztályok, rendelők, önálló praxis."
+    },
+    {
+      "id": "vedono_bsc",
+      "level": "BSc",
+      "domain": "Egészségügyi gondozás és prevenció",
+      "program": "Védőnő",
+      "duration_semesters": 8,
+      "modes": [
+        "nappali",
+        "levelező"
+      ],
+      "goals": "Prevenció, tanácsadás, közösségi egészség.",
+      "careers": "Védőnői szolgálatok, iskolai védőnő."
+    }
+  ]
+}

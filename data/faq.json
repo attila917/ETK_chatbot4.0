@@ -1,0 +1,77 @@
+[
+  {
+    "id": "munkarend",
+    "keywords": [
+      "munkarend",
+      "nappali",
+      "levelező",
+      "részidős",
+      "időbeosztás",
+      "órarend"
+    ],
+    "answer": "Az ETK szakok többsége **nappali** és több esetben **levelező** munkarendben is elérhető. A konkrét szaknál jelöljük a válaszban; ha bizonytalan vagy, írd meg melyik szak érdekel és pontosan megmondom."
+  },
+  {
+    "id": "finanszirozas",
+    "keywords": [
+      "állami",
+      "államilag finanszírozott",
+      "önköltség",
+      "tandíj",
+      "költség"
+    ],
+    "answer": "A legtöbb szakon van **államilag finanszírozott** és **önköltséges** forma is. A felvételi évi keretek a központi felvételin dőlnek el; a pontos információk a felvi.hu-n érhetők el."
+  },
+  {
+    "id": "felveteli_pont",
+    "keywords": [
+      "pont",
+      "ponthatár",
+      "ponthatárok",
+      "pontszámítás",
+      "felvételi pont"
+    ],
+    "answer": "Konkrét **ponthatárt** csak a központi kihirdetés után lehet tudni. Általánosságban: törekedj a minél jobb érettségi eredményekre + többletpontokra. Segítek személyre szabott pontszám-becsléssel, ha megadod az érettségi tárgyaidat."
+  },
+  {
+    "id": "gyakorlat",
+    "keywords": [
+      "gyakorlat",
+      "klinikai gyakorlat",
+      "szakmai gyakorlat",
+      "terepgyakorlat"
+    ],
+    "answer": "Minden egészségtudományi szak **erős gyakorlati** fókuszú: szaktantermek, klinikai/területi gyakorlatok, oktatói mentorálással. A válaszban jelzem a kiválasztott szak tipikus gyakorlati helyszíneit."
+  },
+  {
+    "id": "elhelyezkedes",
+    "keywords": [
+      "elhelyezkedés",
+      "munkaerőpiac",
+      "munkalehetőség",
+      "állás"
+    ],
+    "answer": "Az ETK végzettségek iránt **magas a munkaerőpiaci kereslet**: kórházak, rendelők, közösségi ellátás, sport/wellness, menedzsment. A szakhoz igazítva részletezem a tipikus munkaköröket."
+  },
+  {
+    "id": "jelentkezes_hatarido",
+    "keywords": [
+      "határidő",
+      "jelentkezés",
+      "felvételi jelentkezés",
+      "dátum"
+    ],
+    "answer": "A **jelentkezési határidőket** a központi felvételi rendszer teszi közzé (felvi.hu). A legbiztosabb, ha ott ellenőrzöd az aktuális dátumokat; én közben segítek a szakválasztásban és a dokumentumlista összeállításában."
+  },
+  {
+    "id": "kampusz_varos",
+    "keywords": [
+      "hol van",
+      "helyszín",
+      "város",
+      "campus",
+      "kar"
+    ],
+    "answer": "Az ETK több városi helyszínen jelen van; a választott szakhoz tartozó oktatási helyszínt a válaszban jelzem. Ha megírod a preferált várost, ahhoz igazítom az ajánlást."
+  }
+]
